@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  majsoul-login:
+    build: .
+    container_name: majsoul-login
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./screenshots:/app/screenshots
+    # Example usage: passing accounts directly
+    # command: ["user1@example.com", "user2@example.com", "pass1", "pass2"]
